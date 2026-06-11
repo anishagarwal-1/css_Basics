@@ -1,0 +1,26 @@
+
+h1{
+    color: aquamarine;
+    background-color: blueviolet;
+}
+section
+{
+    color: brown;
+    background-color: cornflowerblue;
+}
+#First_section{
+    color: black;
+    background-color: yellow;
+}
+#Second_section{
+    color: beige;
+    background-color: chartreuse;
+}
+a{
+    color: white;
+    background-color: Black;
+}
+footer{
+    color: brown;
+    background-color:wheat ;
+}

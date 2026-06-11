@@ -1,0 +1,24 @@
+.one{
+    height: 100px;
+    width: 200px;
+    border: 1px solid;
+}
+
+.one{
+    background-color: aqua;
+}
+.two{
+    background-color: aquamarine;
+    color: green;
+}
+
+.one:hover{
+    background-color: blue;
+}
+.two:hover{
+    background-color: blueviolet;
+}
+*{
+    margin: 0%;
+    
+}

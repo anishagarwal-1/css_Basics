@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main>section{
+    color: aliceblue;
+    background-color: black;
+    border: 15px solid greenyellow;
+    padding: 10px;
+    border-radius: 100px pink;
+    outline: 3px solid green;
+    }
+p{
+    color: blue;
+    
+    background-color: aqua;
+    padding: 10px 100px ;
+    text-align: center;
+    text-decoration: 2px  double overline  wheat;
+    word-spacing: 15px;
+    line-height: 30px;
+    letter-spacing: 2px;
+    font-size: 24px;
+    font-family: monospace;
+    font-weight: 900;
+    font-style: italic;
+}
+a{
+    text-decoration:5px line-through dotted pink;
+    text-transform: capitalize;
+    font-size: 30px;
+
+}
+h1{
+    color: blue;
+        text-decoration:5px line-through dotted pink;
+
+        text-shadow: 20px 40px 3px green;
+
+}
+span{
+    color: brown;
+    font-size: 30px;
+    word-spacing: 10px;
+    font-style: normal;
+}
+p::first-letter{
+    font-size: 50px;
+}

@@ -1,0 +1,38 @@
+*{
+    margin :0;
+    padding: 0 ;
+    box-sizing: border-box;
+}
+
+#first_main section{
+    background-color: aqua;
+    color: blue;
+}
+
+#second_main section{
+    color: rgb(209, 18, 18);
+    background-color: rgb(248, 166, 66);
+}
+
+#first_article>p{
+    background-color: lawngreen;
+    color: green;
+}
+#second_article>p{
+    background-color: pink;
+    color: purple;
+}
+
+article{
+    background-color: black;
+    color: brown;
+}
+
+h1+h3{
+    background-color: cornflowerblue;
+    color: blue;
+}
+p~h1{
+    background-color: darkgoldenrod;
+    color: rgb(18, 22, 22);
+}
